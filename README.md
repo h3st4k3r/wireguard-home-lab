@@ -1,17 +1,6 @@
 # Construyendo una VPN doméstica profesional con WireGuard en Debian
 
-En este artículo vamos a construir una infraestructura VPN profesional
-sobre Debian utilizando WireGuard, orientada a exponer un laboratorio
-doméstico a Internet de forma controlada, minimizando superficie de
-ataque y manteniendo el control completo del perímetro.
-
-Todo el código necesario (scripts de instalación y generación de
-clientes) se encuentra disponible en el siguiente repositorio:
-
-https://github.com/h3st4k3r/wireguard-home-lab
-
-El objetivo no es simplemente "hacer que funcione", sino diseñar una
-arquitectura coherente, reproducible y técnicamente justificable.
+<img width="904" height="987" alt="image" src="https://github.com/user-attachments/assets/ca70c9ed-876b-4712-9a53-f1778206399b" />
 
 ## Objetivo del proyecto
 
