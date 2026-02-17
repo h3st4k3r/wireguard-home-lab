@@ -1,16 +1,3 @@
----
-date: 2026-02-17
-draft: false
-tags:
-- vpn
-- wireguard
-- debian
-- laboratorio
-- ciberseguridad
-title: Construyendo una VPN doméstica profesional con WireGuard en
-  Debian
----
-
 # Construyendo una VPN doméstica profesional con WireGuard en Debian
 
 En este artículo vamos a construir una infraestructura VPN profesional
